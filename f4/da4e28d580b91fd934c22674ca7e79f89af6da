@@ -1,0 +1,33 @@
+.gitignore
+  s_7fd6ebb35163fb::t_54060d80265663 1-4
+README.md
+  s_7fd6ebb35163fb::t_4f441d59e8807d 1-17
+app/layout.js
+  s_7fd6ebb35163fb::t_94d9533da2cc29 1-7
+app/page.js
+  s_7fd6ebb35163fb::t_39c9628960aa42 1-24
+lib/self-accepted.js
+  s_7fd6ebb35163fb::t_10864f3f4f86fc 1-9
+lib/source.js
+  s_7fd6ebb35163fb::t_6c6a7ce9e671d8 1
+package-lock.json
+  s_7fd6ebb35163fb::t_0ca3b07b880ef9 1-1116
+package.json
+  s_7fd6ebb35163fb::t_17a320fbb43c2e 1-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f4da4e28d580b91fd934c22674ca7e79f89af6da",
+  "prompts": {},
+  "sessions": {
+    "s_7fd6ebb35163fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2795c-c24a-7d52-9891-e4ea55d32350",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "fireairforce <32598811+fireairforce@users.noreply.github.com>"
+    }
+  }
+}
